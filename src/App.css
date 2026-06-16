@@ -1,0 +1,67 @@
+.app {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.app-title {
+  margin-bottom: 16px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.counter-display {
+  font-size: 56px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.button-row button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2d6cdf;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.button-row button:hover {
+  background-color: #2458b8;
+}
+
+.goal-message {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f9d55;
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.message-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-bottom: 16px;
+}
+
+.message-display {
+  font-size: 16px;
+  color: #444;
+  min-height: 24px;
+}
